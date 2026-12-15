@@ -1,20 +1,74 @@
 [
   {
-    "title": "UFC Fight Night: Adesanya vs Kopylov",
-    "main_utc": "2026-12-05T18:00:00+00:00",
+    "title": "UFC Fight Night: Rodriguez vs. Garcia",
+    "main_utc": "2027-01-17T01:00:00+00:00",
     "prelims_utc": null,
-    "location": "ANB Arena, Riyadh, Saudi Arabia",
+    "location": "American Airlines Center, Dallas, TX, USA",
     "broadcaster": "Paramount+",
     "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
-    "uid": "58acbc54-6da8-5a1c-a26d-be999f35434c@againstthefence.com"
+    "uid": "2b543de4-4aad-5481-b36e-9b9b45713dff@againstthefence.com"
   },
   {
-    "title": "UFC 335: Oliveira vs. Lopes",
-    "main_utc": "2026-12-13T01:00:00+00:00",
+    "title": "UFC Fight Night: Brady vs. Bonfim",
+    "main_utc": "2027-01-24T01:00:00+00:00",
     "prelims_utc": null,
     "location": "Location TBA",
     "broadcaster": "Paramount+",
     "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
-    "uid": "71ceb7ae-c183-5ca5-be66-33a9055313f9@againstthefence.com"
+    "uid": "dbd11eb1-a940-5bcd-87ab-0e5436ee1739@againstthefence.com"
+  },
+  {
+    "title": "UFC 336: Van vs. Kape",
+    "main_utc": "2027-01-31T00:00:00+00:00",
+    "prelims_utc": null,
+    "location": "Location TBA",
+    "broadcaster": "Paramount+",
+    "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
+    "uid": "9953b2bd-18c0-5c80-b0cd-94fbda81250b@againstthefence.com"
+  },
+  {
+    "title": "UFC Fight Night: Salkilld vs. Saint Denis",
+    "main_utc": "2027-02-06T22:00:00+00:00",
+    "prelims_utc": null,
+    "location": "Location TBA",
+    "broadcaster": "Paramount+",
+    "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
+    "uid": "cdd813dc-1f1e-5406-9d76-3595ff18f53b@againstthefence.com"
+  },
+  {
+    "title": "UFC Fight Night: Pyfer vs. Nickal",
+    "main_utc": "2027-02-14T01:00:00+00:00",
+    "prelims_utc": null,
+    "location": "Location TBA",
+    "broadcaster": "Paramount+",
+    "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
+    "uid": "164c7543-dc0c-540c-8f00-92a162429c51@againstthefence.com"
+  },
+  {
+    "title": "UFC 337: Strickland vs. Imavov 2",
+    "main_utc": "2027-02-21T01:00:00+00:00",
+    "prelims_utc": null,
+    "location": "Location TBA",
+    "broadcaster": "Paramount+",
+    "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
+    "uid": "8991d90a-a42f-59ae-bed8-e751724dac8a@againstthefence.com"
+  },
+  {
+    "title": "UFC Fight Night: Vegas",
+    "main_utc": "2027-02-28T01:00:00+00:00",
+    "prelims_utc": null,
+    "location": "Location TBA",
+    "broadcaster": "Paramount+",
+    "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
+    "uid": "0e0bc000-bd7a-552a-ace3-8f83269a8023@againstthefence.com"
+  },
+  {
+    "title": "UFC Fight Night: Japan",
+    "main_utc": "2027-03-27T15:00:00+00:00",
+    "prelims_utc": null,
+    "location": "Location TBA",
+    "broadcaster": "Paramount+",
+    "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
+    "uid": "add28928-89e9-5b19-883d-f4d9c494d6f4@againstthefence.com"
   }
 ]

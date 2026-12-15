@@ -6,22 +6,82 @@ X-WR-CALDESC:Free UFC event calendar by Against The Fence
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:58acbc54-6da8-5a1c-a26d-be999f35434c@againstthefence.com
-DTSTAMP:20261204T065640Z
-DTSTART:20261205T180000Z
-DTEND:20261205T210000Z
-SUMMARY:UFC Fight Night: Adesanya vs Kopylov
-DESCRIPTION:Where to watch\nUFC Fight Night: Adesanya vs Kopylov main card: 6:00 PM Sat UK time (1:00 PM Sat ET) on Paramount+.\n\nIf the judges ruin your night\, we will be there to say it plainly - ATF\n\nWatch along for free on Against The Fence (click the link)\n
-LOCATION:ANB Arena\, Riyadh\, Saudi Arabia
+UID:2b543de4-4aad-5481-b36e-9b9b45713dff@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:UFC Fight Night: Rodriguez vs. Garcia
+DESCRIPTION:Where to watch\nUFC Fight Night: Rodriguez vs. Garcia main card: 1:00 AM Sun UK time (8:00 PM Sat ET) on Paramount+.\n\nWatch the event\, and head to ATF for the fan verdict they won't give you on broadcast\n\nWatch along for free on Against The Fence (click the link)\n
+LOCATION:American Airlines Center\, Dallas\, TX\, USA
 URL:https://www.youtube.com/c/AgainstTheFence
 END:VEVENT
 BEGIN:VEVENT
-UID:71ceb7ae-c183-5ca5-be66-33a9055313f9@againstthefence.com
-DTSTAMP:20261204T065640Z
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
-SUMMARY:UFC 335: Oliveira vs. Lopes
-DESCRIPTION:Where to watch\nUFC 335: Oliveira vs. Lopes main card: 1:00 AM Sun UK time (8:00 PM Sat ET) on Paramount+.\n\nSkip the corporate waffle. Watch the fights\, come argue with us live - ATF\n\nWatch along for free on Against The Fence (click the link)\n
+UID:dbd11eb1-a940-5bcd-87ab-0e5436ee1739@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:UFC Fight Night: Brady vs. Bonfim
+DESCRIPTION:Where to watch\nUFC Fight Night: Brady vs. Bonfim main card: 1:00 AM Sun UK time (8:00 PM Sat ET) on Paramount+.\n\nWe do not do polite\, sterile analysis. We do fan energy\, sharp takes\, and proper watch-alongs - ATF\n\nWatch along for free on Against The Fence (click the link)\n
+LOCATION:Location TBA
+URL:https://www.youtube.com/c/AgainstTheFence
+END:VEVENT
+BEGIN:VEVENT
+UID:9953b2bd-18c0-5c80-b0cd-94fbda81250b@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270131T000000Z
+DTEND:20270131T030000Z
+SUMMARY:UFC 336: Van vs. Kape
+DESCRIPTION:Where to watch\nUFC 336: Van vs. Kape main card: 12:00 AM Sun UK time (7:00 PM Sat ET) on Paramount+.\n\nIf the judges ruin your night\, we will be there to say it plainly - ATF\n\nWatch along for free on Against The Fence (click the link)\n
+LOCATION:Location TBA
+URL:https://www.youtube.com/c/AgainstTheFence
+END:VEVENT
+BEGIN:VEVENT
+UID:cdd813dc-1f1e-5406-9d76-3595ff18f53b@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270206T220000Z
+DTEND:20270207T010000Z
+SUMMARY:UFC Fight Night: Salkilld vs. Saint Denis
+DESCRIPTION:Where to watch\nUFC Fight Night: Salkilld vs. Saint Denis main card: 10:00 PM Sat UK time (5:00 PM Sat ET) on Paramount+.\n\nSkip the corporate waffle. Watch the fights\, come argue with us live - ATF\n\nWatch along for free on Against The Fence (click the link)\n
+LOCATION:Location TBA
+URL:https://www.youtube.com/c/AgainstTheFence
+END:VEVENT
+BEGIN:VEVENT
+UID:164c7543-dc0c-540c-8f00-92a162429c51@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270214T010000Z
+DTEND:20270214T040000Z
+SUMMARY:UFC Fight Night: Pyfer vs. Nickal
+DESCRIPTION:Where to watch\nUFC Fight Night: Pyfer vs. Nickal main card: 1:00 AM Sun UK time (8:00 PM Sat ET) on Paramount+.\n\nThe card starts in the cage\, but the real chaos starts in the comments - ATF\n\nWatch along for free on Against The Fence (click the link)\n
+LOCATION:Location TBA
+URL:https://www.youtube.com/c/AgainstTheFence
+END:VEVENT
+BEGIN:VEVENT
+UID:8991d90a-a42f-59ae-bed8-e751724dac8a@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
+SUMMARY:UFC 337: Strickland vs. Imavov 2
+DESCRIPTION:Where to watch\nUFC 337: Strickland vs. Imavov 2 main card: 1:00 AM Sun UK time (8:00 PM Sat ET) on Paramount+.\n\nWatch the event\, and head to ATF for the fan verdict they won't give you on broadcast\n\nWatch along for free on Against The Fence (click the link)\n
+LOCATION:Location TBA
+URL:https://www.youtube.com/c/AgainstTheFence
+END:VEVENT
+BEGIN:VEVENT
+UID:0e0bc000-bd7a-552a-ace3-8f83269a8023@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270228T010000Z
+DTEND:20270228T040000Z
+SUMMARY:UFC Fight Night: Vegas
+DESCRIPTION:Where to watch\nUFC Fight Night: Vegas main card: 1:00 AM Sun UK time (8:00 PM Sat ET) on Paramount+.\n\nWe do not do polite\, sterile analysis. We do fan energy\, sharp takes\, and proper watch-alongs - ATF\n\nWatch along for free on Against The Fence (click the link)\n
+LOCATION:Location TBA
+URL:https://www.youtube.com/c/AgainstTheFence
+END:VEVENT
+BEGIN:VEVENT
+UID:add28928-89e9-5b19-883d-f4d9c494d6f4@againstthefence.com
+DTSTAMP:20261215T061302Z
+DTSTART:20270327T150000Z
+DTEND:20270327T180000Z
+SUMMARY:UFC Fight Night: Japan
+DESCRIPTION:Where to watch\nUFC Fight Night: Japan main card: 3:00 PM Sat UK time (11:00 AM Sat ET) on Paramount+.\n\nWatch the event\, and head to ATF for the fan verdict they won't give you on broadcast\n\nWatch along for free on Against The Fence (click the link)\n
 LOCATION:Location TBA
 URL:https://www.youtube.com/c/AgainstTheFence
 END:VEVENT
