@@ -63,6 +63,15 @@
     "uid": "0e0bc000-bd7a-552a-ace3-8f83269a8023@againstthefence.com"
   },
   {
+    "title": "UFC Fight Night: Vegas",
+    "main_utc": "2027-03-07T01:00:00+00:00",
+    "prelims_utc": null,
+    "location": "Location TBA",
+    "broadcaster": "Paramount+",
+    "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
+    "uid": "9a5ea2e2-9498-5dd2-ba2a-65bd012214e9@againstthefence.com"
+  },
+  {
     "title": "UFC Fight Night: London",
     "main_utc": "2027-03-20T20:00:00+00:00",
     "prelims_utc": null,
