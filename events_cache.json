@@ -28,12 +28,12 @@
   },
   {
     "title": "UFC Fight Night: Salkilld vs. Saint Denis",
-    "main_utc": "2027-02-06T22:00:00+00:00",
+    "main_utc": "2027-02-07T01:00:00+00:00",
     "prelims_utc": null,
     "location": "Location TBA",
     "broadcaster": "Paramount+",
     "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
-    "uid": "cdd813dc-1f1e-5406-9d76-3595ff18f53b@againstthefence.com"
+    "uid": "d8d46f6f-f45a-5b4c-a7c3-ebec0893ab17@againstthefence.com"
   },
   {
     "title": "UFC Fight Night: Pyfer vs. Nickal",
@@ -46,7 +46,7 @@
   },
   {
     "title": "UFC 337: Strickland vs. Imavov 2",
-    "main_utc": "2027-02-21T01:00:00+00:00",
+    "main_utc": "2027-02-21T00:00:00+00:00",
     "prelims_utc": null,
     "location": "Location TBA",
     "broadcaster": "Paramount+",
@@ -54,13 +54,13 @@
     "uid": "8991d90a-a42f-59ae-bed8-e751724dac8a@againstthefence.com"
   },
   {
-    "title": "UFC Fight Night: Vegas",
+    "title": "UFC Fight Night: Fiziev vs. Ribovics",
     "main_utc": "2027-02-28T01:00:00+00:00",
     "prelims_utc": null,
     "location": "Location TBA",
     "broadcaster": "Paramount+",
     "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
-    "uid": "0e0bc000-bd7a-552a-ace3-8f83269a8023@againstthefence.com"
+    "uid": "d32007a5-549a-5d63-89f0-1087626fd574@againstthefence.com"
   },
   {
     "title": "UFC Fight Night: Vegas",
@@ -82,11 +82,11 @@
   },
   {
     "title": "UFC Fight Night: Japan",
-    "main_utc": "2027-03-27T15:00:00+00:00",
+    "main_utc": "2027-03-28T02:00:00+00:00",
     "prelims_utc": null,
     "location": "Location TBA",
     "broadcaster": "Paramount+",
     "source_url": "https://www.espn.com/mma/schedule/_/league/ufc",
-    "uid": "add28928-89e9-5b19-883d-f4d9c494d6f4@againstthefence.com"
+    "uid": "8ed9cb4b-629e-5d00-827a-bb1140cba6b5@againstthefence.com"
   }
 ]
